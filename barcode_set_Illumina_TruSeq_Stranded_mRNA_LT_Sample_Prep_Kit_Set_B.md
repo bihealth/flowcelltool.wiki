@@ -1,0 +1,59 @@
+```
+cat <<"EOF" >barcode_set_Illumina_TruSeq_Stranded_mRNA_LT_Sample_Prep_Kit_Set_B.json
+{
+  "name": "Illumina TruSeq Stranded mRNA LT Sample Prep Kit Set B",
+  "short_name": "TSMRB",
+  "description": "Index barcode for the Illumina TruSeq Stranded mRNA LT Sample Prep\r\nKit Set B.\r\n\r\nAll trademarks or copyrights are those of Illumina, Inc.\r\n\r\nThe sequences here are used in the hope that they are useful, no\r\nwarranty of any kind is implied.",
+  "entries": [
+    {
+      "name": "AR001",
+      "sequence": "ATCACG"
+    },
+    {
+      "name": "AR003",
+      "sequence": "TTAGGC"
+    },
+    {
+      "name": "AR008",
+      "sequence": "ACTTGA"
+    },
+    {
+      "name": "AR009",
+      "sequence": "GATCAG"
+    },
+    {
+      "name": "AR010",
+      "sequence": "TAGCTT"
+    },
+    {
+      "name": "AR011",
+      "sequence": "GGCTAC"
+    },
+    {
+      "name": "AR020",
+      "sequence": "GTGGCC"
+    },
+    {
+      "name": "AR021",
+      "sequence": "GTTTCG"
+    },
+    {
+      "name": "AR022",
+      "sequence": "CGTACG"
+    },
+    {
+      "name": "AR023",
+      "sequence": "GAGTGG"
+    },
+    {
+      "name": "AR025",
+      "sequence": "ACTGAT"
+    },
+    {
+      "name": "AR027",
+      "sequence": "ATTCCT"
+    }
+  ]
+}
+EOF
+```
