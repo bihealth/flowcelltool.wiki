@@ -4,7 +4,7 @@ Most documentation lives at [ReadTheDocs](flowcelltool.readthdocs.org), the wiki
 
 ## Agilent SureSelect XT
 
-- [Agilent SureSelect XT](barcode_set_Agilent_SureSelect_XT)- [Illumina TruSeq RNA Set A](barcode_set_Illumina_TruSeq_Stranded_mRNA_LT_Sample_Prep_Kit_Set_A)
+- [Agilent SureSelect XT](barcode_set_Agilent_SureSelect_XT)
 
 ## Agilent SureSelect V6
 
