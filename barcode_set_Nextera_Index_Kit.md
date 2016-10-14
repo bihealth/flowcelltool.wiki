@@ -1,43 +1,55 @@
 {
-  "name": "Nextera DNA Index 2",
-  "short_name": "NDI2",
+  "name": "Nextera Index Kit",
+  "short_name": "NIK",
   "description": "Index barcode for the Nextera Index Kit.\r\n\r\nAll trademarks or copyrights are those of Illumina, Inc.\r\n\r\nThe sequences here are used in the hope that they are useful, no warranty of any kind is implied.",
   "entries": [
     {
-      "name": "N501",
-      "sequence": "TAGATCGC"
+      "name": "N701",
+      "sequence": "TAAGGCGA"
     },
     {
-      "name": "N502",
-      "sequence": "CTCTCTAT"
+      "name": "N702",
+      "sequence": "CGTACTAG"
     },
     {
-      "name": "N503",
-      "sequence": "TATCCTCT"
+      "name": "N703",
+      "sequence": "AGGCAGAA"
     },
     {
-      "name": "N504",
-      "sequence": "AGAGTAGA"
+      "name": "N704",
+      "sequence": "TCCTGAGC"
     },
     {
-      "name": "N505",
-      "sequence": "GTAAGGAG"
+      "name": "N705",
+      "sequence": "GGACTCCT"
     },
     {
-      "name": "N506",
-      "sequence": "ACTGCATA"
+      "name": "N706",
+      "sequence": "TAGGCATG"
     },
     {
-      "name": "N507",
-      "sequence": "AAGGAGTA"
+      "name": "N707",
+      "sequence": "CTCTCTAC"
     },
     {
-      "name": "N508",
-      "sequence": "CTAAGCCT"
+      "name": "N708",
+      "sequence": "CAGAGAGG"
     },
     {
-      "name": "N517",
-      "sequence": "GCGTAAGA"
+      "name": "N709",
+      "sequence": "GCTACGCT"
+    },
+    {
+      "name": "N710",
+      "sequence": "CGAGGCTG"
+    },
+    {
+      "name": "N711",
+      "sequence": "AAGAGGCA"
+    },
+    {
+      "name": "N712",
+      "sequence": "GTAGAGGA"
     }
   ]
 }
