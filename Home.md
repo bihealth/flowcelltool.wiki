@@ -38,4 +38,4 @@ Most documentation lives at [ReadTheDocs](flowcelltool.readthdocs.org), the wiki
 - [Nextera Index Kit](barcode_set_Nextera_Index_Kit)
 - [Nextera DNA Index 2](barcode_set_Nextera_DNA_Index_2)
 - [Nextera XT Index 2](barcode_set_Nextera_XT_Index_2)
-- [Nextera Enrichment Rapid Capture Index 2](barcode_set_Nextera_Enrichment_Rapid_Capture_Index_2)
+- [ScriptSeq Index PCR Primers](barcode_set_ScriptSeq_Index_PCR_Primers)
